@@ -10,6 +10,8 @@ num2 = int(second)
 
 # Calculate the sum
 result = num1 + num2
+result2 = num1 - num2
 
 # Print the result 
 print("Sum: ", result)
+print("Diff: ", result2)
